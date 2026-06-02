@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    
+</body>
+<script>
+    async function fetchApi() {
+    for(let i = 1; i < 43; i++){
+        await fetch(`https://rickandmortyapi.com/api/character?page=${i}`)
+        .then(res => res.json())
+        .then(data =>{
+            console.log(data)
+            data.results.forEach(result => {
+                console.log(result.id, result.name)
+                let abradolfLincler = document.createElement("p")
+                abradolfLincler.textContent = result.name
+                document.querySelector("body").append(abradolfLincler)
+            })
+        })
+    }
+    }
+    fetchApi()
+</script>
+</html>

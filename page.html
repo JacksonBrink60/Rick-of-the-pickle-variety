@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: "Comic Sans MS";
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        a:visited{
+            color: black;
+        }
+        .topInfo {
+            display: flex;
+            justify-content: space-between;
+        }
+        .otherInfo {
+            display: flex;
+        }
+        .button:hover{
+            background-color: orange;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="topInfo">
+            <div id="rickImg">
+                <img src="rick.png" alt="Ha" style="width: 40px; height: 40px;cursor: pointer;">
+            </div>
+            <div class="otherInfo">
+                <h3><a href="https://rickandmortyapi.com/documentation" style="margin-right: 10px;">Docs</a></h3>
+                <h3><a href="https://rickandmortyapi.com/about" style="margin-right: 10px;">About</a></h3>
+                <h3><a href="https://rickandmortyapi.com/support-us" style="border: 1px solid orange; border-radius: 10px; padding-left: 10px;padding-right: 10px;padding-top: 5px;padding-bottom: 5px;"
+                    class="button">SUPPORT</a></h3>
+            </div>
+        </div>
+    </header>
+    <script>
+        const main = document.getElementById("rickImg")
+        main.addEventListener("click", (e)=>{
+            
+        })
+    </script>
+</body>
+</html>
